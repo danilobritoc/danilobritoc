@@ -37,4 +37,3 @@ I'm always growing to become an even better professional, combining technical sk
 ## 💎 How is work with me?
 
 
-# LET'S CHANGE OUR LIVES
